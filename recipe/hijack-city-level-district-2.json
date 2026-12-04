@@ -1,0 +1,1079 @@
+{
+  "kind": "stage",
+  "kit": "bay-everyday",
+  "program": {
+    "use": "office",
+    "seed": 4,
+    "layouts": {
+      "office": "islands"
+    }
+  },
+  "level": {
+    "door": "out",
+    "exit": false,
+    "mechanics": [
+      {
+        "kind": "win-when",
+        "when": {
+          "var": "looked-round",
+          "gte": 1
+        }
+      },
+      {
+        "kind": "bag",
+        "slice": "bag"
+      }
+    ]
+  },
+  "title": "Hijack City · district",
+  "play": {
+    "minigames": [
+      {
+        "id": "desk",
+        "game": "deskwork",
+        "title": "Synergetics Intranet",
+        "at": {
+          "at": [
+            25,
+            5
+          ],
+          "r": 2.6
+        },
+        "prompt": "sit down and log in",
+        "gold": 0.1,
+        "purse": "held:bag:coin",
+        "level": "held:bag:commendation",
+        "each": "held:bag:commendation",
+        "schedules": [
+          [
+            {
+              "at": 2,
+              "kind": "invoice",
+              "patience": 90
+            },
+            {
+              "at": 32.3,
+              "kind": "tps",
+              "patience": 90
+            },
+            {
+              "at": 55.8,
+              "kind": "tps",
+              "patience": 90
+            },
+            {
+              "at": 81.3,
+              "kind": "tps",
+              "patience": 90
+            },
+            {
+              "at": 113.5,
+              "kind": "tps",
+              "patience": 90
+            },
+            {
+              "at": 140,
+              "kind": "invoice",
+              "patience": 90
+            },
+            {
+              "at": 172.5,
+              "kind": "decision",
+              "patience": 90
+            }
+          ],
+          [
+            {
+              "at": 2,
+              "kind": "invoice",
+              "patience": 80
+            },
+            {
+              "at": 25.8,
+              "kind": "tps",
+              "patience": 80
+            },
+            {
+              "at": 48,
+              "kind": "tps",
+              "patience": 80
+            },
+            {
+              "at": 72.3,
+              "kind": "tps",
+              "patience": 80
+            },
+            {
+              "at": 97.8,
+              "kind": "tps",
+              "patience": 80
+            },
+            {
+              "at": 122.8,
+              "kind": "invoice",
+              "patience": 80
+            },
+            {
+              "at": 148.3,
+              "kind": "decision",
+              "patience": 80
+            },
+            {
+              "at": 173.3,
+              "kind": "decision",
+              "patience": 80
+            }
+          ],
+          [
+            {
+              "at": 2,
+              "kind": "invoice",
+              "patience": 70
+            },
+            {
+              "at": 21.5,
+              "kind": "tps",
+              "patience": 70
+            },
+            {
+              "at": 23,
+              "kind": "tps",
+              "patience": 70
+            },
+            {
+              "at": 30.3,
+              "kind": "tps",
+              "patience": 70
+            },
+            {
+              "at": 76.5,
+              "kind": "tps",
+              "patience": 70
+            },
+            {
+              "at": 83.8,
+              "kind": "invoice",
+              "patience": 70
+            },
+            {
+              "at": 132,
+              "kind": "decision",
+              "patience": 70
+            },
+            {
+              "at": 139.3,
+              "kind": "decision",
+              "patience": 70
+            },
+            {
+              "at": 166,
+              "kind": "decision",
+              "patience": 70
+            },
+            {
+              "at": 166.3,
+              "kind": "decision",
+              "patience": 70
+            },
+            {
+              "at": 178.5,
+              "kind": "invoice",
+              "patience": 70
+            }
+          ],
+          [
+            {
+              "at": 2,
+              "kind": "invoice",
+              "patience": 60
+            },
+            {
+              "at": 17.8,
+              "kind": "tps",
+              "patience": 60
+            },
+            {
+              "at": 18.8,
+              "kind": "tps",
+              "patience": 60
+            },
+            {
+              "at": 23,
+              "kind": "tps",
+              "patience": 60
+            },
+            {
+              "at": 65.8,
+              "kind": "tps",
+              "patience": 60
+            },
+            {
+              "at": 71.8,
+              "kind": "invoice",
+              "patience": 60
+            },
+            {
+              "at": 99.8,
+              "kind": "decision",
+              "patience": 60
+            },
+            {
+              "at": 109,
+              "kind": "decision",
+              "patience": 60
+            },
+            {
+              "at": 143.8,
+              "kind": "decision",
+              "patience": 60
+            },
+            {
+              "at": 144,
+              "kind": "decision",
+              "patience": 60
+            },
+            {
+              "at": 155.3,
+              "kind": "invoice",
+              "patience": 60
+            },
+            {
+              "at": 176,
+              "kind": "invoice",
+              "patience": 60
+            }
+          ],
+          [
+            {
+              "at": 2,
+              "kind": "invoice",
+              "patience": 50
+            },
+            {
+              "at": 15.5,
+              "kind": "tps",
+              "patience": 50
+            },
+            {
+              "at": 16.3,
+              "kind": "tps",
+              "patience": 50
+            },
+            {
+              "at": 19.8,
+              "kind": "tps",
+              "patience": 50
+            },
+            {
+              "at": 42.5,
+              "kind": "tps",
+              "patience": 50
+            },
+            {
+              "at": 51.5,
+              "kind": "invoice",
+              "patience": 50
+            },
+            {
+              "at": 94.3,
+              "kind": "decision",
+              "patience": 50
+            },
+            {
+              "at": 103.3,
+              "kind": "decision",
+              "patience": 50
+            },
+            {
+              "at": 136.5,
+              "kind": "decision",
+              "patience": 50
+            },
+            {
+              "at": 136.8,
+              "kind": "decision",
+              "patience": 50
+            },
+            {
+              "at": 142.8,
+              "kind": "invoice",
+              "patience": 50
+            },
+            {
+              "at": 162.8,
+              "kind": "invoice",
+              "patience": 50
+            }
+          ],
+          [
+            {
+              "at": 2,
+              "kind": "invoice",
+              "patience": 40
+            },
+            {
+              "at": 9.5,
+              "kind": "tps",
+              "patience": 40
+            },
+            {
+              "at": 10,
+              "kind": "tps",
+              "patience": 40
+            },
+            {
+              "at": 12,
+              "kind": "tps",
+              "patience": 40
+            },
+            {
+              "at": 24.5,
+              "kind": "tps",
+              "patience": 40
+            },
+            {
+              "at": 30,
+              "kind": "invoice",
+              "patience": 40
+            },
+            {
+              "at": 56,
+              "kind": "decision",
+              "patience": 40
+            },
+            {
+              "at": 61.5,
+              "kind": "decision",
+              "patience": 40
+            },
+            {
+              "at": 71.5,
+              "kind": "decision",
+              "patience": 40
+            },
+            {
+              "at": 71.8,
+              "kind": "decision",
+              "patience": 40
+            },
+            {
+              "at": 75,
+              "kind": "invoice",
+              "patience": 40
+            },
+            {
+              "at": 81,
+              "kind": "invoice",
+              "patience": 40
+            },
+            {
+              "at": 104.3,
+              "kind": "invoice",
+              "patience": 40
+            },
+            {
+              "at": 110.3,
+              "kind": "invoice",
+              "patience": 40
+            },
+            {
+              "at": 132.8,
+              "kind": "decision",
+              "patience": 40
+            },
+            {
+              "at": 139.5,
+              "kind": "tps",
+              "patience": 40
+            },
+            {
+              "at": 163,
+              "kind": "decision",
+              "patience": 40
+            },
+            {
+              "at": 178.5,
+              "kind": "invoice",
+              "patience": 40
+            }
+          ]
+        ],
+        "if": {
+          "var": "held:bag:office-id",
+          "gte": 1
+        },
+        "locked": "Security: no badge, no desk. The agency did say to bring ID."
+      }
+    ],
+    "cues": [
+      {
+        "id": "desk-reception-hello",
+        "when": {
+          "near": {
+            "at": [
+              11,
+              4
+            ],
+            "r": 4
+          }
+        },
+        "once": true,
+        "then": {
+          "say": "Reception: You must be the new temp. Desk 104, down the hall on the right. Badge visible at all times. We will know.",
+          "as": "toast",
+          "ttl": 6
+        }
+      },
+      {
+        "id": "desk-won",
+        "when": {
+          "on": "minigame-won:desk"
+        },
+        "then": {
+          "say": "Darla: Great shift! Come back tomorrow. Tomorrow is any time you like, legally speaking.",
+          "as": "toast",
+          "ttl": 5
+        }
+      },
+      {
+        "id": "desk-lost",
+        "when": {
+          "on": "minigame-lost:desk"
+        },
+        "then": {
+          "say": "Darla: We need to talk about your numbers. Not now. Never, ideally. Try again.",
+          "as": "toast",
+          "ttl": 5
+        }
+      }
+    ]
+  },
+  "figures": {
+    "hero": {
+      "heroRef": "hijack-city-hero",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "jog",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "jog",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "sprint"
+      }
+    }
+  },
+  "entities": [
+    {
+      "id": "hero",
+      "pilotable": true,
+      "rule": {
+        "type": "platform",
+        "speed": 3.6,
+        "walkSpeed": 1.6,
+        "walkStride": 2,
+        "turn": 2.6,
+        "jumpSpeed": 6.5,
+        "jumpWindup": 0.15,
+        "stride": 1.72,
+        "sprintStride": 2.93,
+        "eye": 0,
+        "collideRadius": 0.3,
+        "collideHeight": 1.726,
+        "step": 0.3,
+        "strikeContact": [
+          0.28,
+          0.62
+        ],
+        "weapons": [
+          {
+            "id": "fist",
+            "name": "Fist",
+            "figure": "drawn",
+            "reach": 0.95,
+            "damage": 0.5,
+            "guard": {
+              "clip": "mv_guard_fist",
+              "pose": "shield",
+              "prop": "shield"
+            },
+            "sidearm": {
+              "id": "pistol",
+              "name": "Pistol",
+              "mode": "auto",
+              "weapon": {
+                "fireClass": "sight",
+                "auto": true,
+                "rof": 3,
+                "magazine": 12,
+                "reload": 1.4,
+                "damage": 1.33,
+                "impact": 6,
+                "range": 35,
+                "coreAngle": 3,
+                "eye": 1.25,
+                "hand": "right",
+                "fxScale": 0.15,
+                "fxColor": 16765562,
+                "reserve": 0,
+                "loaded": 0
+              },
+              "aim": "mv_aim_pistol",
+              "pose": "gunslinger",
+              "hand": "right"
+            },
+            "moveset": {
+              "moves": {
+                "jab": {
+                  "clip": "mv_fist_jab",
+                  "strike": "jab",
+                  "role": "opener",
+                  "dur": 0.3667,
+                  "contact": [
+                    0.4,
+                    0.5
+                  ],
+                  "cancel": 0.5909,
+                  "travel": {
+                    "kind": "step",
+                    "m": 0.15,
+                    "wait": 0.1818
+                  },
+                  "damage": 1
+                },
+                "cross": {
+                  "clip": "mv_fist_cross",
+                  "strike": "cross",
+                  "role": "filler",
+                  "dur": 0.4333,
+                  "contact": [
+                    0.42,
+                    0.52
+                  ],
+                  "cancel": 0.6154,
+                  "travel": {
+                    "kind": "step",
+                    "m": 0.2,
+                    "wait": 0.1538
+                  },
+                  "damage": 1.2
+                },
+                "hook": {
+                  "clip": "mv_fist_hook",
+                  "strike": "hook",
+                  "role": "finisher",
+                  "dur": 0.5667,
+                  "contact": [
+                    0.46,
+                    0.58
+                  ],
+                  "cancel": 1,
+                  "travel": {
+                    "kind": "lunge",
+                    "m": 0.35,
+                    "wait": 0.1176
+                  },
+                  "damage": 2,
+                  "impact": 2.5,
+                  "topple": true
+                },
+                "uppercut": {
+                  "clip": "mv_fist_uppercut",
+                  "strike": "uppercut",
+                  "role": "opener",
+                  "dur": 0.5333,
+                  "contact": [
+                    0.64,
+                    0.76
+                  ],
+                  "cancel": 1,
+                  "travel": {
+                    "kind": "step",
+                    "m": 0.2,
+                    "wait": 0.125
+                  },
+                  "damage": 1.6,
+                  "impact": 1.5,
+                  "cooldown": 0.6667
+                },
+                "rising-uppercut": {
+                  "clip": "mv_fist_rising-uppercut",
+                  "strike": "uppercut",
+                  "role": "launcher",
+                  "dur": 0.5333,
+                  "contact": [
+                    0.58,
+                    0.8
+                  ],
+                  "cancel": 1,
+                  "travel": {
+                    "kind": "step",
+                    "m": 0.25,
+                    "wait": 0.125
+                  },
+                  "damage": 1.4,
+                  "launch": 8.5,
+                  "cooldown": 0.5,
+                  "rise": true
+                },
+                "air-jab": {
+                  "clip": "mv_fist_air-jab",
+                  "strike": "jab",
+                  "role": "opener",
+                  "dur": 0.3333,
+                  "contact": [
+                    0.4,
+                    0.5
+                  ],
+                  "cancel": 0.6,
+                  "travel": null,
+                  "damage": 1,
+                  "air": true
+                },
+                "air-cross": {
+                  "clip": "mv_fist_air-cross",
+                  "strike": "cross",
+                  "role": "filler",
+                  "dur": 0.4,
+                  "contact": [
+                    0.42,
+                    0.52
+                  ],
+                  "cancel": 0.625,
+                  "travel": null,
+                  "damage": 1.2,
+                  "air": true
+                },
+                "air-hammer": {
+                  "clip": "mv_fist_air-hammer",
+                  "strike": "hook",
+                  "role": "finisher",
+                  "dur": 0.5333,
+                  "contact": [
+                    0.46,
+                    0.58
+                  ],
+                  "cancel": 1,
+                  "travel": null,
+                  "damage": 2,
+                  "impact": 2.5,
+                  "topple": true,
+                  "air": true,
+                  "slam": 14
+                }
+              },
+              "tree": {
+                "L": {
+                  "move": "jab",
+                  "depth": 1,
+                  "combos": [
+                    "one-two-hook"
+                  ],
+                  "next": {
+                    "L": {
+                      "move": "cross",
+                      "depth": 2,
+                      "combos": [
+                        "one-two-hook"
+                      ],
+                      "next": {
+                        "L": {
+                          "move": "hook",
+                          "depth": 3,
+                          "combos": [
+                            "one-two-hook"
+                          ],
+                          "ends": [
+                            "one-two-hook"
+                          ]
+                        }
+                      }
+                    }
+                  }
+                },
+                "H": {
+                  "move": "uppercut",
+                  "depth": 1,
+                  "combos": [
+                    "uppercut"
+                  ],
+                  "ends": [
+                    "uppercut"
+                  ]
+                },
+                "bH": {
+                  "move": "rising-uppercut",
+                  "depth": 1,
+                  "combos": [
+                    "rising-uppercut"
+                  ],
+                  "ends": [
+                    "rising-uppercut"
+                  ]
+                }
+              },
+              "airTree": {
+                "L": {
+                  "move": "air-jab",
+                  "depth": 1,
+                  "combos": [
+                    "air-flurry"
+                  ],
+                  "next": {
+                    "L": {
+                      "move": "air-cross",
+                      "depth": 2,
+                      "combos": [
+                        "air-flurry"
+                      ],
+                      "next": {
+                        "L": {
+                          "move": "air-hammer",
+                          "depth": 3,
+                          "combos": [
+                            "air-flurry"
+                          ],
+                          "ends": [
+                            "air-flurry"
+                          ]
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "ready": "mv_fist_ready",
+              "buffer": 0.2,
+              "late": 0.2333,
+              "pause": [
+                0.2667,
+                0.8333
+              ],
+              "blend": 0.0667,
+              "rest": 0.5
+            }
+          }
+        ],
+        "moveset": {
+          "moves": {
+            "jab": {
+              "clip": "mv_fist_jab",
+              "strike": "jab",
+              "role": "opener",
+              "dur": 0.3667,
+              "contact": [
+                0.4,
+                0.5
+              ],
+              "cancel": 0.5909,
+              "travel": {
+                "kind": "step",
+                "m": 0.15,
+                "wait": 0.1818
+              },
+              "damage": 1
+            },
+            "cross": {
+              "clip": "mv_fist_cross",
+              "strike": "cross",
+              "role": "filler",
+              "dur": 0.4333,
+              "contact": [
+                0.42,
+                0.52
+              ],
+              "cancel": 0.6154,
+              "travel": {
+                "kind": "step",
+                "m": 0.2,
+                "wait": 0.1538
+              },
+              "damage": 1.2
+            },
+            "hook": {
+              "clip": "mv_fist_hook",
+              "strike": "hook",
+              "role": "finisher",
+              "dur": 0.5667,
+              "contact": [
+                0.46,
+                0.58
+              ],
+              "cancel": 1,
+              "travel": {
+                "kind": "lunge",
+                "m": 0.35,
+                "wait": 0.1176
+              },
+              "damage": 2,
+              "impact": 2.5,
+              "topple": true
+            },
+            "uppercut": {
+              "clip": "mv_fist_uppercut",
+              "strike": "uppercut",
+              "role": "opener",
+              "dur": 0.5333,
+              "contact": [
+                0.64,
+                0.76
+              ],
+              "cancel": 1,
+              "travel": {
+                "kind": "step",
+                "m": 0.2,
+                "wait": 0.125
+              },
+              "damage": 1.6,
+              "impact": 1.5,
+              "cooldown": 0.6667
+            },
+            "rising-uppercut": {
+              "clip": "mv_fist_rising-uppercut",
+              "strike": "uppercut",
+              "role": "launcher",
+              "dur": 0.5333,
+              "contact": [
+                0.58,
+                0.8
+              ],
+              "cancel": 1,
+              "travel": {
+                "kind": "step",
+                "m": 0.25,
+                "wait": 0.125
+              },
+              "damage": 1.4,
+              "launch": 8.5,
+              "cooldown": 0.5,
+              "rise": true
+            },
+            "air-jab": {
+              "clip": "mv_fist_air-jab",
+              "strike": "jab",
+              "role": "opener",
+              "dur": 0.3333,
+              "contact": [
+                0.4,
+                0.5
+              ],
+              "cancel": 0.6,
+              "travel": null,
+              "damage": 1,
+              "air": true
+            },
+            "air-cross": {
+              "clip": "mv_fist_air-cross",
+              "strike": "cross",
+              "role": "filler",
+              "dur": 0.4,
+              "contact": [
+                0.42,
+                0.52
+              ],
+              "cancel": 0.625,
+              "travel": null,
+              "damage": 1.2,
+              "air": true
+            },
+            "air-hammer": {
+              "clip": "mv_fist_air-hammer",
+              "strike": "hook",
+              "role": "finisher",
+              "dur": 0.5333,
+              "contact": [
+                0.46,
+                0.58
+              ],
+              "cancel": 1,
+              "travel": null,
+              "damage": 2,
+              "impact": 2.5,
+              "topple": true,
+              "air": true,
+              "slam": 14
+            }
+          },
+          "tree": {
+            "L": {
+              "move": "jab",
+              "depth": 1,
+              "combos": [
+                "one-two-hook"
+              ],
+              "next": {
+                "L": {
+                  "move": "cross",
+                  "depth": 2,
+                  "combos": [
+                    "one-two-hook"
+                  ],
+                  "next": {
+                    "L": {
+                      "move": "hook",
+                      "depth": 3,
+                      "combos": [
+                        "one-two-hook"
+                      ],
+                      "ends": [
+                        "one-two-hook"
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "H": {
+              "move": "uppercut",
+              "depth": 1,
+              "combos": [
+                "uppercut"
+              ],
+              "ends": [
+                "uppercut"
+              ]
+            },
+            "bH": {
+              "move": "rising-uppercut",
+              "depth": 1,
+              "combos": [
+                "rising-uppercut"
+              ],
+              "ends": [
+                "rising-uppercut"
+              ]
+            }
+          },
+          "airTree": {
+            "L": {
+              "move": "air-jab",
+              "depth": 1,
+              "combos": [
+                "air-flurry"
+              ],
+              "next": {
+                "L": {
+                  "move": "air-cross",
+                  "depth": 2,
+                  "combos": [
+                    "air-flurry"
+                  ],
+                  "next": {
+                    "L": {
+                      "move": "air-hammer",
+                      "depth": 3,
+                      "combos": [
+                        "air-flurry"
+                      ],
+                      "ends": [
+                        "air-flurry"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "ready": "mv_fist_ready",
+          "buffer": 0.2,
+          "late": 0.2333,
+          "pause": [
+            0.2667,
+            0.8333
+          ],
+          "blend": 0.0667,
+          "rest": 0.5
+        },
+        "weapon": {
+          "fireClass": "sight",
+          "auto": true,
+          "rof": 3,
+          "magazine": 12,
+          "reload": 1.4,
+          "damage": 1.33,
+          "impact": 6,
+          "range": 35,
+          "coreAngle": 3,
+          "eye": 1.25,
+          "hand": "right",
+          "fxScale": 0.15,
+          "fxColor": 16765562,
+          "reserve": 0,
+          "loaded": 0
+        },
+        "holster": true
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "hero"
+      },
+      "transform": {
+        "pos": [
+          11.002,
+          5.35,
+          0
+        ],
+        "heading": 1.57
+      }
+    }
+  ],
+  "camera": {
+    "rule": "follow",
+    "target": "hero",
+    "dist": 8.45,
+    "height": 2.948,
+    "lookH": 1.1,
+    "lead": 1.5
+  },
+  "events": {
+    "hud": [
+      {
+        "text": "W / S  run · Z  walk · A / D  turn · Space  jump · click  strike",
+        "slot": "bottom",
+        "ttl": 12
+      }
+    ]
+  },
+  "figureGrade": "play",
+  "manaHud": {
+    "rows": "events",
+    "theme": {
+      "from": {
+        "name": "Downtown",
+        "tokens": {
+          "ink": "#f3f5f7",
+          "panel": "#101317",
+          "line": "#f5c518",
+          "accent": "#f5c518",
+          "accent2": "#5fd38a",
+          "harm": "#ff4d4d",
+          "hp": "#5fd38a",
+          "shield": "#5aa9ff"
+        },
+        "case": "upper",
+        "corner": "square",
+        "frame": "hairline",
+        "plate": "solid",
+        "focus": "bar",
+        "halo": "shadow",
+        "slant": "none",
+        "transition": "fade",
+        "backdrop": "blur",
+        "material": "glass",
+        "stage": "none",
+        "overlay": "none",
+        "icons": "line",
+        "hud": "bare",
+        "ornaments": [],
+        "from": "modern"
+      },
+      "icons": "solid"
+    },
+    "map": {
+      "shops": false
+    }
+  },
+  "screen": "screen"
+}

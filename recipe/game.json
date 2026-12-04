@@ -1,0 +1,166 @@
+{
+  "kind": "game",
+  "title": "Hijack City",
+  "store": {
+    "slices": [
+      {
+        "name": "hero",
+        "kind": "character"
+      },
+      {
+        "name": "campaign",
+        "kind": "progression"
+      },
+      {
+        "name": "bag",
+        "kind": "inventory"
+      }
+    ]
+  },
+  "levels": [
+    {
+      "title": "The district",
+      "ref": "hijack-city-level-district-0"
+    },
+    {
+      "title": "The City Museum",
+      "ref": "hijack-city-level-district-1"
+    },
+    {
+      "title": "Synergetics Tower",
+      "ref": "hijack-city-level-district-2"
+    },
+    {
+      "title": "City Hall",
+      "ref": "hijack-city-level-district-3"
+    },
+    {
+      "title": "Public Library",
+      "ref": "hijack-city-level-district-4"
+    },
+    {
+      "title": "Arcade",
+      "ref": "hijack-city-level-district-5"
+    },
+    {
+      "title": "The Hendersons' house",
+      "ref": "hijack-city-level-district-6"
+    }
+  ],
+  "links": [
+    {
+      "from": {
+        "ref": "hijack-city-level-district-0",
+        "door": "museum"
+      },
+      "to": {
+        "ref": "hijack-city-level-district-1",
+        "door": "out"
+      }
+    },
+    {
+      "from": {
+        "ref": "hijack-city-level-district-0",
+        "door": "office"
+      },
+      "to": {
+        "ref": "hijack-city-level-district-2",
+        "door": "out"
+      }
+    },
+    {
+      "from": {
+        "ref": "hijack-city-level-district-0",
+        "door": "cityhall"
+      },
+      "to": {
+        "ref": "hijack-city-level-district-3",
+        "door": "out"
+      }
+    },
+    {
+      "from": {
+        "ref": "hijack-city-level-district-0",
+        "door": "library"
+      },
+      "to": {
+        "ref": "hijack-city-level-district-4",
+        "door": "out"
+      }
+    },
+    {
+      "from": {
+        "ref": "hijack-city-level-district-0",
+        "door": "arcade"
+      },
+      "to": {
+        "ref": "hijack-city-level-district-5",
+        "door": "out"
+      }
+    },
+    {
+      "from": {
+        "ref": "hijack-city-level-district-0",
+        "door": "house"
+      },
+      "to": {
+        "ref": "hijack-city-level-district-6",
+        "door": "out"
+      }
+    }
+  ],
+  "music": {
+    "victory": "hijack-city-cue-victory",
+    "defeat": "hijack-city-cue-defeat",
+    "menu": "hijack-city-cue-menu"
+  },
+  "theme": {
+    "bg": "#f7ede0",
+    "panel": "#fff9f2",
+    "line": "#b3bed5",
+    "ink": "#191f2b",
+    "accent": "#d36e58",
+    "accent2": "#5659a5"
+  },
+  "shell": "play",
+  "front": {
+    "layout": "lower-third",
+    "credits": {}
+  },
+  "ui": {
+    "theme": {
+      "from": {
+        "name": "Downtown",
+        "tokens": {
+          "ink": "#f3f5f7",
+          "panel": "#101317",
+          "line": "#f5c518",
+          "accent": "#f5c518",
+          "accent2": "#5fd38a",
+          "harm": "#ff4d4d",
+          "hp": "#5fd38a",
+          "shield": "#5aa9ff"
+        },
+        "case": "upper",
+        "corner": "square",
+        "frame": "hairline",
+        "plate": "solid",
+        "focus": "bar",
+        "halo": "shadow",
+        "slant": "none",
+        "transition": "fade",
+        "backdrop": "blur",
+        "material": "glass",
+        "stage": "none",
+        "overlay": "none",
+        "icons": "line",
+        "hud": "bare",
+        "ornaments": [],
+        "from": "modern"
+      },
+      "icons": "solid"
+    }
+  },
+  "screen": "screen",
+  "contractVersion": 1
+}
