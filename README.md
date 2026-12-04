@@ -1,5 +1,7 @@
 # Hijack City
 
+**[▶ Play Hijack City](https://zombico.github.io/hijack-city-mojulo-demo/)** in your browser (a desktop browser with a GPU; the first level is a big download).
+
 A standalone playable game exported from [mojulo](https://github.com/zombico/mojulo) — recipes, not renders: `recipe/` is the sovereign source, everything else is its deterministic derived render.
 
 ## Provenance
