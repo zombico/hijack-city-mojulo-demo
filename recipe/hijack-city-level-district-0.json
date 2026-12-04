@@ -18,7 +18,7 @@
         "foliage": 128,
         "accent": "#b8442c"
       },
-      "seed": 1553360412
+      "seed": 1942931990
     }
   },
   "show": "geocity",
@@ -68,7 +68,8 @@
     ],
     "museum": {
       "name": "The City Museum"
-    }
+    },
+    "crowd": "none"
   },
   "clouds": "fair",
   "cone": true,
@@ -107,477 +108,6 @@
         "strafe": "Jog_Fwd_Loop",
         "sprint": "Sprint_Loop"
       }
-    },
-    "person-1": {
-      "hero": {
-        "cast": "male",
-        "tune": {
-          "shoulders": 0.98,
-          "waist": 0.92,
-          "hips": 0.95
-        },
-        "expression": {
-          "mouthCorner": 0.005
-        },
-        "gesture": "relaxed",
-        "hair": {
-          "style": "crop"
-        },
-        "palette": {
-          "Skin": "#f7ead0",
-          "Hair": "#1c1714",
-          "Top": "#5b6442",
-          "Bottom": "#4f5638"
-        },
-        "outfit": {
-          "type": "outfit",
-          "style": "fatigues",
-          "dials": {
-            "ornament": 0
-          }
-        },
-        "stylism": {
-          "genre": "modern",
-          "register": "grounded",
-          "detail": "considered"
-        }
-      },
-      "grade": "play",
-      "crowd": true,
-      "budget": 8000
-    },
-    "person-2": {
-      "hero": {
-        "cast": "female",
-        "tune": {
-          "shoulders": 0.92,
-          "waist": 0.86,
-          "hips": 1.01,
-          "neck": 1.06
-        },
-        "expression": {
-          "mouthCorner": 0.005,
-          "browRaise": 0.008,
-          "aperture": 0.75
-        },
-        "hair": {
-          "style": "bun"
-        },
-        "palette": {
-          "Skin": "#eadaba",
-          "Hair": "#8f3b1b",
-          "Top": "#a2947c",
-          "Bottom": "#8a7458"
-        },
-        "outfit": {
-          "type": "outfit",
-          "style": "streetwear",
-          "dials": {
-            "ornament": 0
-          }
-        },
-        "stylism": {
-          "genre": "modern",
-          "register": "grounded",
-          "detail": "considered",
-          "silhouette": "barrel"
-        }
-      },
-      "grade": "play",
-      "crowd": true,
-      "budget": 8000
-    },
-    "person-3": {
-      "hero": {
-        "cast": "male",
-        "tune": {
-          "shoulders": 0.94
-        },
-        "expression": {
-          "aperture": 0.75
-        },
-        "hair": {
-          "style": "swept"
-        },
-        "palette": {
-          "Skin": "#604134",
-          "Hair": "#1c1714",
-          "Top": "#b69e78",
-          "Bottom": "#f1dbbb"
-        },
-        "outfit": {
-          "type": "outfit",
-          "style": "streetwear",
-          "dials": {
-            "ornament": 0
-          }
-        },
-        "stylism": {
-          "genre": "modern",
-          "register": "grounded",
-          "detail": "considered",
-          "silhouette": "barrel"
-        }
-      },
-      "grade": "play",
-      "crowd": true,
-      "budget": 8000
-    },
-    "person-4": {
-      "hero": {
-        "cast": "male",
-        "tune": {
-          "shoulders": 1.06
-        },
-        "expression": {
-          "browTilt": -0.006,
-          "mouthCorner": -0.003,
-          "browRaise": 0.008,
-          "aperture": 0.75
-        },
-        "hair": {
-          "style": "taper"
-        },
-        "palette": {
-          "Skin": "#eadaba",
-          "Hair": "#1c1714",
-          "Top": "#eef0f3",
-          "Bottom": "#24272f",
-          "Outer": "#24272f"
-        },
-        "outfit": {
-          "type": "outfit",
-          "style": "suit",
-          "dials": {
-            "ornament": 0
-          }
-        },
-        "stylism": {
-          "genre": "modern",
-          "register": "grounded",
-          "detail": "considered"
-        }
-      },
-      "grade": "play",
-      "crowd": true,
-      "budget": 8000
-    },
-    "person-5": {
-      "hero": {
-        "cast": "female",
-        "tune": {
-          "shoulders": 1.12,
-          "legs": 1.05,
-          "depth": 1.05,
-          "waist": 0.94,
-          "hips": 1.06,
-          "neck": 1.06
-        },
-        "expression": {
-          "mouthCorner": -0.003
-        },
-        "hair": {
-          "style": "bob"
-        },
-        "palette": {
-          "Skin": "#f3e7db",
-          "Hair": "#1c1714",
-          "Top": "#8a7458",
-          "Bottom": "#a2947c"
-        },
-        "outfit": {
-          "type": "outfit",
-          "style": "streetwear",
-          "dials": {
-            "ornament": 0
-          }
-        },
-        "stylism": {
-          "genre": "modern",
-          "register": "grounded",
-          "detail": "considered",
-          "silhouette": "barrel"
-        }
-      },
-      "grade": "play",
-      "crowd": true,
-      "budget": 8000
-    },
-    "person-6": {
-      "hero": {
-        "cast": "female",
-        "tune": {
-          "shoulders": 1.12,
-          "legs": 1.05,
-          "depth": 1.05,
-          "waist": 0.94,
-          "hips": 1.06,
-          "neck": 1.06
-        },
-        "expression": {
-          "browTilt": 0.006
-        },
-        "hair": {
-          "style": "bun"
-        },
-        "palette": {
-          "Skin": "#604134",
-          "Hair": "#3b2a20",
-          "Top": "#eef0f3",
-          "Bottom": "#24272f",
-          "Outer": "#24272f"
-        },
-        "outfit": {
-          "type": "outfit",
-          "style": "suit",
-          "dials": {
-            "ornament": 0
-          }
-        },
-        "stylism": {
-          "genre": "modern",
-          "register": "grounded",
-          "detail": "considered"
-        }
-      },
-      "grade": "play",
-      "crowd": true,
-      "budget": 8000
-    },
-    "person-7": {
-      "hero": {
-        "cast": "male",
-        "tune": {
-          "shoulders": 1.06
-        },
-        "expression": {
-          "mouthCorner": -0.003,
-          "aperture": 0.75
-        },
-        "hair": {
-          "style": "crop"
-        },
-        "palette": {
-          "Skin": "#eadaba",
-          "Hair": "#3b2a20",
-          "Top": "#766e62",
-          "Bottom": "#a2947c"
-        },
-        "outfit": {
-          "type": "outfit",
-          "style": "streetwear",
-          "dials": {
-            "ornament": 0
-          }
-        },
-        "stylism": {
-          "genre": "modern",
-          "register": "grounded",
-          "detail": "considered",
-          "silhouette": "barrel"
-        }
-      },
-      "grade": "play",
-      "crowd": true,
-      "budget": 8000
-    },
-    "person-8": {
-      "hero": {
-        "cast": "male",
-        "tune": {
-          "shoulders": 1.15,
-          "legs": 1.05,
-          "depth": 1.05
-        },
-        "expression": {
-          "aperture": 0.75
-        },
-        "hair": {
-          "style": "swept"
-        },
-        "palette": {
-          "Skin": "#825c43",
-          "Hair": "#3b2a20",
-          "Top": "#eef0f3",
-          "Bottom": "#24272f",
-          "Outer": "#24272f"
-        },
-        "outfit": {
-          "type": "outfit",
-          "style": "suit",
-          "dials": {
-            "ornament": 0
-          }
-        },
-        "stylism": {
-          "genre": "modern",
-          "register": "grounded",
-          "detail": "considered"
-        }
-      },
-      "grade": "play",
-      "crowd": true,
-      "budget": 8000
-    },
-    "person-9": {
-      "hero": {
-        "cast": "male",
-        "tune": {
-          "shoulders": 1.15,
-          "legs": 1.05,
-          "depth": 1.05
-        },
-        "expression": {
-          "mouthCorner": -0.003,
-          "aperture": 0.75
-        },
-        "hair": {
-          "style": "swept"
-        },
-        "palette": {
-          "Skin": "#3a312a",
-          "Hair": "#5a3c28",
-          "Top": "#eef0f3",
-          "Bottom": "#24272f",
-          "Outer": "#24272f"
-        },
-        "outfit": {
-          "type": "outfit",
-          "style": "suit",
-          "dials": {
-            "ornament": 0
-          }
-        },
-        "stylism": {
-          "genre": "modern",
-          "register": "grounded",
-          "detail": "considered"
-        }
-      },
-      "grade": "play",
-      "crowd": true,
-      "budget": 8000
-    },
-    "person-10": {
-      "hero": {
-        "cast": "male",
-        "tune": {
-          "shoulders": 1.06
-        },
-        "expression": {
-          "aperture": 1.2
-        },
-        "hair": {
-          "style": "taper"
-        },
-        "palette": {
-          "Skin": "#604134",
-          "Hair": "#1c1714",
-          "Top": "#17181c",
-          "Bottom": "#17181c",
-          "Outer": "#2e2b28"
-        },
-        "outfit": {
-          "type": "outfit",
-          "style": "operative",
-          "dials": {
-            "ornament": 0
-          }
-        },
-        "stylism": {
-          "genre": "modern",
-          "register": "grounded",
-          "detail": "considered",
-          "silhouette": "needle"
-        }
-      },
-      "grade": "play",
-      "crowd": true,
-      "budget": 8000
-    },
-    "person-11": {
-      "hero": {
-        "cast": "female",
-        "tune": {
-          "shoulders": 0.92,
-          "waist": 0.86,
-          "hips": 1.01,
-          "neck": 1.06
-        },
-        "expression": {
-          "mouthCorner": 0.005
-        },
-        "hair": {
-          "style": "bob"
-        },
-        "palette": {
-          "Skin": "#eadaba",
-          "Hair": "#1c1714",
-          "Top": "#eef0f3",
-          "Bottom": "#24272f",
-          "Outer": "#24272f"
-        },
-        "outfit": {
-          "type": "outfit",
-          "style": "suit",
-          "dials": {
-            "ornament": 0
-          }
-        },
-        "stylism": {
-          "genre": "modern",
-          "register": "grounded",
-          "detail": "considered"
-        }
-      },
-      "grade": "play",
-      "crowd": true,
-      "budget": 8000
-    },
-    "person-12": {
-      "hero": {
-        "cast": "female",
-        "tune": {
-          "shoulders": 1.2,
-          "waist": 1.04,
-          "depth": 1.15,
-          "upperArm": 1.2,
-          "forearm": 1.2,
-          "thigh": 1.15,
-          "hips": 1.06,
-          "neck": 1.06
-        },
-        "expression": {
-          "browTilt": 0.006,
-          "aperture": 1.2
-        },
-        "gesture": "guard",
-        "hair": {
-          "style": "wavy",
-          "wave": 1.6
-        },
-        "palette": {
-          "Skin": "#eadaba",
-          "Hair": "#1c1714",
-          "Top": "#a2947c",
-          "Bottom": "#8a7458"
-        },
-        "outfit": {
-          "type": "outfit",
-          "style": "casual",
-          "dials": {
-            "ornament": 0
-          }
-        },
-        "stylism": {
-          "genre": "modern",
-          "register": "grounded",
-          "detail": "considered"
-        }
-      },
-      "grade": "play",
-      "crowd": true,
-      "budget": 8000
     },
     "giver-vince": {
       "hero": {
@@ -618,8 +148,6 @@
         }
       },
       "grade": "play",
-      "crowd": true,
-      "budget": 8000,
       "stand": true
     },
     "giver-reds": {
@@ -661,8 +189,6 @@
         }
       },
       "grade": "play",
-      "crowd": true,
-      "budget": 8000,
       "stand": true
     },
     "giver-dockers": {
@@ -700,8 +226,6 @@
         }
       },
       "grade": "play",
-      "crowd": true,
-      "budget": 8000,
       "stand": true
     },
     "foe-docker": {
@@ -709,7 +233,7 @@
       "library": "quaternius-ual",
       "clips": {
         "walk": "Walk_Loop",
-        "forward": "Walk_Loop",
+        "forward": "Jog_Fwd_Loop",
         "idle": "Idle_Loop",
         "leap": "Jump_Loop",
         "boost": "Jump_Loop",
@@ -717,6 +241,11 @@
         "turn": "Walk_Loop",
         "strafe": "Jog_Fwd_Loop",
         "sprint": "Sprint_Loop"
+      },
+      "moves": {
+        "forward": "jog",
+        "strafe": "jog",
+        "walk": "walk"
       }
     },
     "foe-police": {
@@ -724,7 +253,7 @@
       "library": "quaternius-ual",
       "clips": {
         "walk": "Walk_Loop",
-        "forward": "Walk_Loop",
+        "forward": "Jog_Fwd_Loop",
         "idle": "Idle_Loop",
         "leap": "Jump_Loop",
         "boost": "Jump_Loop",
@@ -732,6 +261,11 @@
         "turn": "Walk_Loop",
         "strafe": "Jog_Fwd_Loop",
         "sprint": "Sprint_Loop"
+      },
+      "moves": {
+        "forward": "jog",
+        "strafe": "jog",
+        "walk": "walk"
       }
     },
     "foe-police-armed": {
@@ -739,7 +273,7 @@
       "library": "quaternius-ual",
       "clips": {
         "walk": "Walk_Loop",
-        "forward": "Walk_Loop",
+        "forward": "Jog_Fwd_Loop",
         "idle": "Idle_Loop",
         "leap": "Jump_Loop",
         "boost": "Jump_Loop",
@@ -747,6 +281,11 @@
         "turn": "Walk_Loop",
         "strafe": "Jog_Fwd_Loop",
         "sprint": "Sprint_Loop"
+      },
+      "moves": {
+        "forward": "jog",
+        "strafe": "jog",
+        "walk": "walk"
       }
     },
     "foe-driver": {
@@ -754,7 +293,7 @@
       "library": "quaternius-ual",
       "clips": {
         "walk": "Walk_Loop",
-        "forward": "Walk_Loop",
+        "forward": "Jog_Fwd_Loop",
         "idle": "Idle_Loop",
         "leap": "Jump_Loop",
         "boost": "Jump_Loop",
@@ -768,7 +307,10 @@
         "topple": "knockedOutDown",
         "getup": "knockedOutUp",
         "swing_neutral": "cross",
-        "swing_forward": "cross"
+        "swing_forward": "cross",
+        "forward": "jog",
+        "strafe": "jog",
+        "walk": "walk"
       }
     }
   },
@@ -12616,7 +12158,8 @@
         "step": 0.3,
         "stride": 1.6,
         "collideRadius": 0.3,
-        "collideHeight": 1.9
+        "collideHeight": 1.9,
+        "gaitFit": true
       },
       "body": {
         "type": "figure-rig",
@@ -12688,7 +12231,8 @@
         "step": 0.3,
         "stride": 1.6,
         "collideRadius": 0.3,
-        "collideHeight": 1.9
+        "collideHeight": 1.9,
+        "gaitFit": true
       },
       "body": {
         "type": "figure-rig",
@@ -12760,7 +12304,8 @@
         "step": 0.3,
         "stride": 1.6,
         "collideRadius": 0.3,
-        "collideHeight": 1.9
+        "collideHeight": 1.9,
+        "gaitFit": true
       },
       "body": {
         "type": "figure-rig",
@@ -12832,7 +12377,8 @@
         "step": 0.3,
         "stride": 1.6,
         "collideRadius": 0.3,
-        "collideHeight": 1.9
+        "collideHeight": 1.9,
+        "gaitFit": true
       },
       "body": {
         "type": "figure-rig",
@@ -13067,7 +12613,8 @@
         "step": 0.3,
         "stride": 1.6,
         "collideRadius": 0.3,
-        "collideHeight": 1.9
+        "collideHeight": 1.9,
+        "gaitFit": true
       },
       "body": {
         "type": "figure-rig",
@@ -13302,7 +12849,8 @@
         "step": 0.3,
         "stride": 1.6,
         "collideRadius": 0.3,
-        "collideHeight": 1.9
+        "collideHeight": 1.9,
+        "gaitFit": true
       },
       "body": {
         "type": "figure-rig",
@@ -13537,7 +13085,8 @@
         "step": 0.3,
         "stride": 1.6,
         "collideRadius": 0.3,
-        "collideHeight": 1.9
+        "collideHeight": 1.9,
+        "gaitFit": true
       },
       "body": {
         "type": "figure-rig",
@@ -13786,7 +13335,8 @@
         "step": 0.3,
         "stride": 1.6,
         "collideRadius": 0.3,
-        "collideHeight": 1.9
+        "collideHeight": 1.9,
+        "gaitFit": true
       },
       "body": {
         "type": "figure-rig",
@@ -14035,7 +13585,8 @@
         "step": 0.3,
         "stride": 1.6,
         "collideRadius": 0.3,
-        "collideHeight": 1.9
+        "collideHeight": 1.9,
+        "gaitFit": true
       },
       "body": {
         "type": "figure-rig",
@@ -14284,7 +13835,8 @@
         "step": 0.3,
         "stride": 1.6,
         "collideRadius": 0.3,
-        "collideHeight": 1.9
+        "collideHeight": 1.9,
+        "gaitFit": true
       },
       "body": {
         "type": "figure-rig",
@@ -14533,7 +14085,8 @@
         "step": 0.3,
         "stride": 1.6,
         "collideRadius": 0.3,
-        "collideHeight": 1.9
+        "collideHeight": 1.9,
+        "gaitFit": true
       },
       "body": {
         "type": "figure-rig",
@@ -16727,7 +16280,8 @@
         "step": 0.3,
         "stride": 1.6,
         "collideRadius": 0.3,
-        "collideHeight": 1.9
+        "collideHeight": 1.9,
+        "gaitFit": true
       },
       "body": {
         "type": "figure-rig",
@@ -16929,7 +16483,8 @@
         "step": 0.3,
         "stride": 1.6,
         "collideRadius": 0.3,
-        "collideHeight": 1.9
+        "collideHeight": 1.9,
+        "gaitFit": true
       },
       "body": {
         "type": "figure-rig",
@@ -17131,7 +16686,8 @@
         "step": 0.3,
         "stride": 1.6,
         "collideRadius": 0.3,
-        "collideHeight": 1.9
+        "collideHeight": 1.9,
+        "gaitFit": true
       },
       "body": {
         "type": "figure-rig",
@@ -17204,7 +16760,8 @@
         "step": 0.3,
         "stride": 1.6,
         "collideRadius": 0.3,
-        "collideHeight": 1.9
+        "collideHeight": 1.9,
+        "gaitFit": true
       },
       "body": {
         "type": "figure-rig",
