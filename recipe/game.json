@@ -115,12 +115,12 @@
     "menu": "hijack-city-cue-menu"
   },
   "theme": {
-    "bg": "#f8ece1",
-    "panel": "#fff9f3",
-    "line": "#b8bcd5",
-    "ink": "#1c1e2b",
+    "bg": "#f7ede0",
+    "panel": "#fff9f2",
+    "line": "#abc1d3",
+    "ink": "#15212a",
     "accent": "#d36e58",
-    "accent2": "#94436b"
+    "accent2": "#774e96"
   },
   "shell": "play",
   "front": {
