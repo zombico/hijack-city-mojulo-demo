@@ -117,10 +117,10 @@
   "theme": {
     "bg": "#f7ede0",
     "panel": "#fff9f2",
-    "line": "#b3bed5",
-    "ink": "#191f2b",
+    "line": "#b0bfd5",
+    "ink": "#18202b",
     "accent": "#d36e58",
-    "accent2": "#5659a5"
+    "accent2": "#3563a6"
   },
   "shell": "play",
   "front": {

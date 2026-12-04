@@ -18,7 +18,7 @@
         "foliage": 128,
         "accent": "#b8442c"
       },
-      "seed": 1544721792
+      "seed": 1553360412
     }
   },
   "show": "geocity",
@@ -90,7 +90,8 @@
         "boost": "Jump_Loop",
         "squat": "Jump_Start",
         "sprint": "sprint"
-      }
+      },
+      "arms": "swing"
     },
     "keeper-fishing": {
       "heroRef": "hijack-city-keeper",
