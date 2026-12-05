@@ -16783,6 +16783,8 @@ const __GAME = {"levelRef":"hijack-city-level-district-2","mechanics":[{"kind":"
     window.__mojWaitInit = true;
     window.addEventListener('message', (e) => {
       const d = e.data;
+      // (opened ahead behind the shell's title, play-shell.js cfg.preload: held, it waits for its init however long)
+      if (d && d.moj === 'game-hold') { window.__mojHeld = true; return; }
       if (!d || d.moj !== 'game-init') return;
       if (d.contractVersion !== __CV) { console.error('game: shell contract v' + d.contractVersion + ' ≠ level v' + __CV + ' — running presets'); fallback(); return; }
       __applyStyle(d.theme);   // presentation sidecar (unversioned): the shell's skin reaches the level
@@ -16818,7 +16820,7 @@ const __GAME = {"levelRef":"hijack-city-level-district-2","mechanics":[{"kind":"
       if (had >= wait) fallback(); else next(now() + tick);
     }, tick);
   })(now() + tick);
-})({ started: () => st.started, fallback: fallback });
+})({ started: () => st.started || !!window.__mojHeld, fallback: fallback });
   } else {
     fallback();
   }
