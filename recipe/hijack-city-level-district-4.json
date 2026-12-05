@@ -1,34 +1,42 @@
 {
   "kind": "stage",
-  "kit": "bay-gallery",
-  "compose": {
-    "intent": {
-      "construction": "gallery",
-      "palette": "gallery",
-      "plot": "gallery",
-      "dressing": "gallery"
-    },
-    "resolved": {
-      "construction": "gallery",
-      "palette": "gallery",
-      "plot": "gallery",
-      "dressing": "gallery",
-      "mood": "even"
-    },
-    "said": {
-      "construction": "pinned",
-      "palette": "pinned",
-      "plot": "pinned",
-      "dressing": "pinned",
-      "mood": "none said: even"
-    }
-  },
-  "props": false,
+  "kit": "island-plaza",
+  "reference": "island-noon",
   "program": {
-    "use": "library",
+    "use": "museum",
     "seed": 4,
-    "scale": 1.5
+    "scale": 2
   },
+  "pens": [
+    {
+      "title": "The Savanna",
+      "life": [
+        "zebra",
+        "ostrich",
+        "giraffe",
+        "elephant"
+      ]
+    },
+    {
+      "title": "Big Cats and Bears",
+      "life": [
+        "lion",
+        "tiger",
+        "brown bear",
+        "polar bear"
+      ]
+    },
+    {
+      "title": "Around the World",
+      "life": [
+        "kangaroo",
+        "flamingo",
+        "penguin",
+        "meerkat",
+        "camel"
+      ]
+    }
+  ],
   "level": {
     "door": "out",
     "exit": false,
@@ -39,49 +47,10 @@
           "var": "looked-round",
           "gte": 1
         }
-      },
-      {
-        "kind": "bag",
-        "slice": "bag"
       }
     ]
   },
   "title": "Hijack City · district",
-  "play": {
-    "minigames": [
-      {
-        "game": "blocks",
-        "id": "blocks",
-        "at": {
-          "at": [
-            16.3,
-            9.7
-          ],
-          "r": 2
-        },
-        "purse": "held:bag:gold"
-      }
-    ],
-    "cues": [
-      {
-        "id": "keeper-blocks-hello",
-        "when": {
-          "near": {
-            "at": [
-              16.3,
-              9.7
-            ],
-            "r": 3
-          }
-        },
-        "once": true,
-        "then": {
-          "say": "One round on the cabinet?",
-          "as": "toast"
-        }
-      }
-    ]
-  },
   "figures": {
     "hero": {
       "heroRef": "hijack-city-hero",
@@ -96,21 +65,6 @@
         "boost": "Jump_Loop",
         "squat": "Jump_Start",
         "sprint": "sprint"
-      }
-    },
-    "keeper-blocks": {
-      "heroRef": "hijack-city-keeper",
-      "library": "quaternius-ual",
-      "clips": {
-        "walk": "Walk_Loop",
-        "forward": "Walk_Loop",
-        "idle": "Idle_Loop",
-        "leap": "Jump_Loop",
-        "boost": "Jump_Loop",
-        "squat": "Jump_Start",
-        "turn": "Walk_Loop",
-        "strafe": "Jog_Fwd_Loop",
-        "sprint": "Sprint_Loop"
       }
     }
   },
@@ -660,34 +614,11 @@
       },
       "transform": {
         "pos": [
-          21.002,
-          6.35,
+          40.002,
+          5.35,
           0
         ],
         "heading": 1.57
-      }
-    },
-    {
-      "id": "keeper-blocks",
-      "rule": {
-        "type": "static",
-        "eye": 0,
-        "stride": 1.6,
-        "collideRadius": 0.3,
-        "collideHeight": 1.7,
-        "step": 0.3
-      },
-      "body": {
-        "type": "figure-rig",
-        "figure": "keeper-blocks"
-      },
-      "transform": {
-        "pos": [
-          16.3,
-          9.7,
-          0
-        ],
-        "heading": -0.667
       }
     }
   ],

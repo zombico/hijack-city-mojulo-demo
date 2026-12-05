@@ -35,16 +35,24 @@
       "ref": "hijack-city-level-district-3"
     },
     {
-      "title": "Public Library",
+      "title": "City Zoo",
       "ref": "hijack-city-level-district-4"
     },
     {
-      "title": "Arcade",
+      "title": "Aquarium",
       "ref": "hijack-city-level-district-5"
     },
     {
-      "title": "The Hendersons' house",
+      "title": "Arcade",
       "ref": "hijack-city-level-district-6"
+    },
+    {
+      "title": "The Hendersons' house",
+      "ref": "hijack-city-level-district-7"
+    },
+    {
+      "title": "Public Library",
+      "ref": "hijack-city-level-district-8"
     }
   ],
   "links": [
@@ -81,7 +89,7 @@
     {
       "from": {
         "ref": "hijack-city-level-district-0",
-        "door": "library"
+        "door": "zoo"
       },
       "to": {
         "ref": "hijack-city-level-district-4",
@@ -91,7 +99,7 @@
     {
       "from": {
         "ref": "hijack-city-level-district-0",
-        "door": "arcade"
+        "door": "aquarium"
       },
       "to": {
         "ref": "hijack-city-level-district-5",
@@ -101,19 +109,34 @@
     {
       "from": {
         "ref": "hijack-city-level-district-0",
-        "door": "house"
+        "door": "arcade"
       },
       "to": {
         "ref": "hijack-city-level-district-6",
         "door": "out"
       }
+    },
+    {
+      "from": {
+        "ref": "hijack-city-level-district-0",
+        "door": "house"
+      },
+      "to": {
+        "ref": "hijack-city-level-district-7",
+        "door": "out"
+      }
+    },
+    {
+      "from": {
+        "ref": "hijack-city-level-district-0",
+        "door": "library"
+      },
+      "to": {
+        "ref": "hijack-city-level-district-8",
+        "door": "out"
+      }
     }
   ],
-  "music": {
-    "victory": "hijack-city-cue-victory",
-    "defeat": "hijack-city-cue-defeat",
-    "menu": "hijack-city-cue-menu"
-  },
   "theme": {
     "bg": "#f7ede0",
     "panel": "#fff9f2",
@@ -123,10 +146,6 @@
     "accent2": "#774e96"
   },
   "shell": "play",
-  "front": {
-    "layout": "lower-third",
-    "credits": {}
-  },
   "ui": {
     "theme": {
       "from": {
@@ -162,5 +181,14 @@
     }
   },
   "screen": "screen",
+  "front": {
+    "layout": "lower-third",
+    "credits": {}
+  },
+  "music": {
+    "victory": "hijack-city-cue-victory",
+    "defeat": "hijack-city-cue-defeat",
+    "menu": "hijack-city-cue-menu"
+  },
   "contractVersion": 1
 }
