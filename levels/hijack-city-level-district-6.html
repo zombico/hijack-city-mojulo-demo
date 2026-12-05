@@ -16053,11 +16053,13 @@ const __GAME = {"levelRef":"hijack-city-level-district-6","mechanics":[{"kind":"
     if (t0 === null) { t0 = t; say({ moj: W.loading, progress: W.progress, step: 'warming up' }); }
     if (last !== null) { D.push(t - last); if (D.length > W.frames) D.shift(); }
     last = t;
-    if ((D.length === W.frames && Math.max(...D) <= W.ratio * Math.min(...D) + W.slack) || t - t0 > W.most) { say({ moj: W.shown }); return; }
+    // (a land still placing its grass, form-land.js __formReady, is not warm however steady its frames: up to landMost)
+    const land = window.__formReady !== false;
+    if ((land && ((D.length === W.frames && Math.max(...D) <= W.ratio * Math.min(...D) + W.slack) || t - t0 > W.most)) || t - t0 > W.landMost) { say({ moj: W.shown }); return; }
     requestAnimationFrame(tick);
   };
   requestAnimationFrame(tick);
-})({"frames":8,"ratio":2,"slack":20,"most":20000,"progress":95,"shown":"game-shown","loading":"game-loading"});
+})({"frames":8,"ratio":2,"slack":20,"most":20000,"landMost":60000,"progress":95,"shown":"game-shown","loading":"game-loading"});
     // (the grace is 1.5 s the shell could have answered in, not 1.5 s on the clock: awaitShell below; framed with no shell
     // that answers, an artifact host's frame, a level with an OPENING shows its title screen as it would alone: the press
     // that starts it is the gesture its sound waits for)
@@ -16276,7 +16278,7 @@ if (_capture) {
   __mojStep(_freeze);
   updateCutaway(); __mojHourPass(); renderer.render(scene, camera);
   controls.addEventListener('change', () => { __mojHourPass(); renderer.render(scene, camera); });
-} else renderer.setAnimationLoop((t) => {
+} else __mojLoop((t) => {
   // paused (shell menu): hold the last frame; the clocked channels resume where they froze
   // (__pauseOffset rebases __mojStep's clock so movers/effects don't jump the gap).
   if (__mojPaused) { if (__pausedAt === null) __pausedAt = t; __mojHourPass(); renderer.render(scene, camera); return; }
@@ -16294,5 +16296,21 @@ if (_capture) {
   window.__mojCost.tick(__cB - __cA, performance.now() - __cB);
   __budget(t);
 });
+// COMPILED AHEAD: a game's world is whole by here, so its shaders are built before its first frame and off the page's
+// thread, where that frame built every one on the thread at once and a slow driver held the page past the browser's
+// patience (its "page unresponsive"). Every program is asked for at once (three's compile); with the browser's parallel
+// compile they are polled until done, without it each link is waited for in a task of its own, so the page answers in
+// between. A compile not done in 20 s starts the loop and draws the rest as it comes
+function __mojLoop(fn) {
+  let on = false, left; const go = () => { if (!on) { on = true; renderer.setAnimationLoop(fn); } };
+  try { left = [...renderer.compile(scene, camera)]; } catch (e) { go(); return; }
+  const gl = renderer.getContext(), par = renderer.extensions.get('KHR_parallel_shader_compile'), t0 = performance.now();
+  const prog = (m) => { const p = renderer.properties.get(m).currentProgram; return p && p.program; };
+  (function poll() {
+    if (par) left = left.filter((m) => { const p = prog(m); return !!p && !gl.getProgramParameter(p, par.COMPLETION_STATUS_KHR); });
+    else { const p = left.length ? prog(left.shift()) : null; if (p) gl.getProgramParameter(p, gl.LINK_STATUS); }
+    if (!left.length || performance.now() - t0 > 20000) go(); else setTimeout(poll, par ? 10 : 0);
+  })();
+}
 </script>
 </body></html>
