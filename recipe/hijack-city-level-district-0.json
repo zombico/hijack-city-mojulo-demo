@@ -73,7 +73,6 @@
     "museum": {
       "name": "The City Museum"
     },
-    "crowd": "none",
     "grass": false,
     "start": "far"
   },
@@ -114,6 +113,933 @@
         "strafe": "Jog_Fwd_Loop",
         "sprint": "Sprint_Loop"
       }
+    },
+    "person-1": {
+      "hero": {
+        "cast": "male",
+        "tune": {
+          "shoulders": 0.98,
+          "waist": 0.92,
+          "hips": 0.95
+        },
+        "expression": {
+          "mouthCorner": 0.005
+        },
+        "gesture": "relaxed",
+        "hair": {
+          "style": "crop"
+        },
+        "palette": {
+          "Skin": "#f7ead0",
+          "Hair": "#1c1714",
+          "Top": "#5b6442",
+          "Bottom": "#4f5638"
+        },
+        "outfit": {
+          "type": "outfit",
+          "style": "fatigues",
+          "dials": {
+            "ornament": 0
+          }
+        },
+        "stylism": {
+          "genre": "modern",
+          "register": "grounded",
+          "detail": "considered"
+        },
+        "form": "tiered",
+        "motion": {
+          "walk": {
+            "strideLength": 0.55,
+            "cross": 0,
+            "stepFlare": 1,
+            "stepRoll": 14,
+            "stanceKnee": 10,
+            "swingLift": 46,
+            "armSwing": 22,
+            "elbowBase": 16,
+            "elbowSwing": 14,
+            "hipSway": 0.05,
+            "pelvisRot": 5,
+            "shoulderRot": 5,
+            "spineTwist": 0.12,
+            "weightShift": 0.35,
+            "headLevel": 7,
+            "lean": 0,
+            "headTilt": 0,
+            "vault": true,
+            "ankleRoll": 8,
+            "toeRoll": 22,
+            "handCurl": 16,
+            "wristGive": 6,
+            "cadence": 1,
+            "stepWidth": 0.16,
+            "heelRise": 30,
+            "seconds": 1.1,
+            "duty": 0.55,
+            "heelMax": 70,
+            "heelRoll": true,
+            "swingFoot": true,
+            "swingClear": 0.008,
+            "tilt": 0
+          }
+        },
+        "laws": 23
+      },
+      "grade": "play",
+      "crowd": true,
+      "budget": 8000
+    },
+    "person-2": {
+      "hero": {
+        "cast": "female",
+        "tune": {
+          "shoulders": 0.92,
+          "waist": 0.86,
+          "hips": 1.01,
+          "neck": 1.06
+        },
+        "expression": {
+          "mouthCorner": 0.005,
+          "browRaise": 0.008,
+          "aperture": 0.75
+        },
+        "hair": {
+          "style": "bun"
+        },
+        "palette": {
+          "Skin": "#eadaba",
+          "Hair": "#8f3b1b",
+          "Top": "#a2947c",
+          "Bottom": "#8a7458"
+        },
+        "outfit": {
+          "type": "outfit",
+          "style": "streetwear",
+          "dials": {
+            "ornament": 0
+          }
+        },
+        "stylism": {
+          "genre": "modern",
+          "register": "grounded",
+          "detail": "considered",
+          "silhouette": "barrel"
+        },
+        "form": "tiered",
+        "motion": {
+          "walk": {
+            "strideLength": 0.55,
+            "cross": 0,
+            "stepFlare": 1,
+            "stepRoll": 14,
+            "stanceKnee": 10,
+            "swingLift": 46,
+            "armSwing": 22,
+            "elbowBase": 16,
+            "elbowSwing": 14,
+            "hipSway": 0.05,
+            "pelvisRot": 5,
+            "shoulderRot": 5,
+            "spineTwist": 0.12,
+            "weightShift": 0.35,
+            "headLevel": 7,
+            "lean": 0,
+            "headTilt": 0,
+            "vault": true,
+            "ankleRoll": 8,
+            "toeRoll": 22,
+            "handCurl": 16,
+            "wristGive": 6,
+            "cadence": 1,
+            "stepWidth": 0.05,
+            "heelRise": 30,
+            "seconds": 1.1,
+            "duty": 0.55,
+            "heelMax": 70,
+            "heelRoll": true,
+            "swingFoot": true,
+            "swingClear": 0.008,
+            "tilt": 0
+          }
+        },
+        "laws": 23
+      },
+      "grade": "play",
+      "crowd": true,
+      "budget": 8000
+    },
+    "person-3": {
+      "hero": {
+        "cast": "male",
+        "tune": {
+          "shoulders": 0.94
+        },
+        "expression": {
+          "aperture": 0.75
+        },
+        "hair": {
+          "style": "swept"
+        },
+        "palette": {
+          "Skin": "#604134",
+          "Hair": "#1c1714",
+          "Top": "#b69e78",
+          "Bottom": "#f1dbbb"
+        },
+        "outfit": {
+          "type": "outfit",
+          "style": "streetwear",
+          "dials": {
+            "ornament": 0
+          }
+        },
+        "stylism": {
+          "genre": "modern",
+          "register": "grounded",
+          "detail": "considered",
+          "silhouette": "barrel"
+        },
+        "form": "tiered",
+        "motion": {
+          "walk": {
+            "strideLength": 0.55,
+            "cross": 0,
+            "stepFlare": 1,
+            "stepRoll": 14,
+            "stanceKnee": 10,
+            "swingLift": 46,
+            "armSwing": 22,
+            "elbowBase": 16,
+            "elbowSwing": 14,
+            "hipSway": 0.05,
+            "pelvisRot": 5,
+            "shoulderRot": 5,
+            "spineTwist": 0.12,
+            "weightShift": 0.35,
+            "headLevel": 7,
+            "lean": 0,
+            "headTilt": 0,
+            "vault": true,
+            "ankleRoll": 8,
+            "toeRoll": 22,
+            "handCurl": 16,
+            "wristGive": 6,
+            "cadence": 1,
+            "stepWidth": 0.16,
+            "heelRise": 30,
+            "seconds": 1.1,
+            "duty": 0.55,
+            "heelMax": 70,
+            "heelRoll": true,
+            "swingFoot": true,
+            "swingClear": 0.008,
+            "tilt": 0
+          }
+        },
+        "laws": 23
+      },
+      "grade": "play",
+      "crowd": true,
+      "budget": 8000
+    },
+    "person-4": {
+      "hero": {
+        "cast": "male",
+        "tune": {
+          "shoulders": 1.06
+        },
+        "expression": {
+          "browTilt": -0.006,
+          "mouthCorner": -0.003,
+          "browRaise": 0.008,
+          "aperture": 0.75
+        },
+        "hair": {
+          "style": "taper"
+        },
+        "palette": {
+          "Skin": "#eadaba",
+          "Hair": "#1c1714",
+          "Top": "#eef0f3",
+          "Bottom": "#24272f",
+          "Outer": "#24272f"
+        },
+        "outfit": {
+          "type": "outfit",
+          "style": "suit",
+          "dials": {
+            "ornament": 0
+          }
+        },
+        "stylism": {
+          "genre": "modern",
+          "register": "grounded",
+          "detail": "considered"
+        },
+        "form": "tiered",
+        "motion": {
+          "walk": {
+            "strideLength": 0.55,
+            "cross": 0,
+            "stepFlare": 1,
+            "stepRoll": 14,
+            "stanceKnee": 10,
+            "swingLift": 46,
+            "armSwing": 22,
+            "elbowBase": 16,
+            "elbowSwing": 14,
+            "hipSway": 0.05,
+            "pelvisRot": 5,
+            "shoulderRot": 5,
+            "spineTwist": 0.12,
+            "weightShift": 0.35,
+            "headLevel": 7,
+            "lean": 0,
+            "headTilt": 0,
+            "vault": true,
+            "ankleRoll": 8,
+            "toeRoll": 22,
+            "handCurl": 16,
+            "wristGive": 6,
+            "cadence": 1,
+            "stepWidth": 0.16,
+            "heelRise": 30,
+            "seconds": 1.1,
+            "duty": 0.55,
+            "heelMax": 70,
+            "heelRoll": true,
+            "swingFoot": true,
+            "swingClear": 0.008,
+            "tilt": 0
+          }
+        },
+        "laws": 23
+      },
+      "grade": "play",
+      "crowd": true,
+      "budget": 8000
+    },
+    "person-5": {
+      "hero": {
+        "cast": "female",
+        "tune": {
+          "shoulders": 1.12,
+          "legs": 1.05,
+          "depth": 1.05,
+          "waist": 0.94,
+          "hips": 1.06,
+          "neck": 1.06
+        },
+        "expression": {
+          "mouthCorner": -0.003
+        },
+        "hair": {
+          "style": "bob"
+        },
+        "palette": {
+          "Skin": "#f3e7db",
+          "Hair": "#1c1714",
+          "Top": "#8a7458",
+          "Bottom": "#a2947c"
+        },
+        "outfit": {
+          "type": "outfit",
+          "style": "streetwear",
+          "dials": {
+            "ornament": 0
+          }
+        },
+        "stylism": {
+          "genre": "modern",
+          "register": "grounded",
+          "detail": "considered",
+          "silhouette": "barrel"
+        },
+        "form": "tiered",
+        "motion": {
+          "walk": {
+            "strideLength": 0.55,
+            "cross": 0,
+            "stepFlare": 1,
+            "stepRoll": 14,
+            "stanceKnee": 10,
+            "swingLift": 46,
+            "armSwing": 22,
+            "elbowBase": 16,
+            "elbowSwing": 14,
+            "hipSway": 0.05,
+            "pelvisRot": 5,
+            "shoulderRot": 5,
+            "spineTwist": 0.12,
+            "weightShift": 0.35,
+            "headLevel": 7,
+            "lean": 0,
+            "headTilt": 0,
+            "vault": true,
+            "ankleRoll": 8,
+            "toeRoll": 22,
+            "handCurl": 16,
+            "wristGive": 6,
+            "cadence": 1,
+            "stepWidth": 0.05,
+            "heelRise": 30,
+            "seconds": 1.1,
+            "duty": 0.55,
+            "heelMax": 70,
+            "heelRoll": true,
+            "swingFoot": true,
+            "swingClear": 0.008,
+            "tilt": 0
+          }
+        },
+        "laws": 23
+      },
+      "grade": "play",
+      "crowd": true,
+      "budget": 8000
+    },
+    "person-6": {
+      "hero": {
+        "cast": "female",
+        "tune": {
+          "shoulders": 1.12,
+          "legs": 1.05,
+          "depth": 1.05,
+          "waist": 0.94,
+          "hips": 1.06,
+          "neck": 1.06
+        },
+        "expression": {
+          "browTilt": 0.006
+        },
+        "hair": {
+          "style": "bun"
+        },
+        "palette": {
+          "Skin": "#604134",
+          "Hair": "#3b2a20",
+          "Top": "#eef0f3",
+          "Bottom": "#24272f",
+          "Outer": "#24272f"
+        },
+        "outfit": {
+          "type": "outfit",
+          "style": "suit",
+          "dials": {
+            "ornament": 0
+          }
+        },
+        "stylism": {
+          "genre": "modern",
+          "register": "grounded",
+          "detail": "considered"
+        },
+        "form": "tiered",
+        "motion": {
+          "walk": {
+            "strideLength": 0.55,
+            "cross": 0,
+            "stepFlare": 1,
+            "stepRoll": 14,
+            "stanceKnee": 10,
+            "swingLift": 46,
+            "armSwing": 22,
+            "elbowBase": 16,
+            "elbowSwing": 14,
+            "hipSway": 0.05,
+            "pelvisRot": 5,
+            "shoulderRot": 5,
+            "spineTwist": 0.12,
+            "weightShift": 0.35,
+            "headLevel": 7,
+            "lean": 0,
+            "headTilt": 0,
+            "vault": true,
+            "ankleRoll": 8,
+            "toeRoll": 22,
+            "handCurl": 16,
+            "wristGive": 6,
+            "cadence": 1,
+            "stepWidth": 0.05,
+            "heelRise": 30,
+            "seconds": 1.1,
+            "duty": 0.55,
+            "heelMax": 70,
+            "heelRoll": true,
+            "swingFoot": true,
+            "swingClear": 0.008,
+            "tilt": 0
+          }
+        },
+        "laws": 23
+      },
+      "grade": "play",
+      "crowd": true,
+      "budget": 8000
+    },
+    "person-7": {
+      "hero": {
+        "cast": "male",
+        "tune": {
+          "shoulders": 1.06
+        },
+        "expression": {
+          "mouthCorner": -0.003,
+          "aperture": 0.75
+        },
+        "hair": {
+          "style": "crop"
+        },
+        "palette": {
+          "Skin": "#eadaba",
+          "Hair": "#3b2a20",
+          "Top": "#766e62",
+          "Bottom": "#a2947c"
+        },
+        "outfit": {
+          "type": "outfit",
+          "style": "streetwear",
+          "dials": {
+            "ornament": 0
+          }
+        },
+        "stylism": {
+          "genre": "modern",
+          "register": "grounded",
+          "detail": "considered",
+          "silhouette": "barrel"
+        },
+        "form": "tiered",
+        "motion": {
+          "walk": {
+            "strideLength": 0.55,
+            "cross": 0,
+            "stepFlare": 1,
+            "stepRoll": 14,
+            "stanceKnee": 10,
+            "swingLift": 46,
+            "armSwing": 22,
+            "elbowBase": 16,
+            "elbowSwing": 14,
+            "hipSway": 0.05,
+            "pelvisRot": 5,
+            "shoulderRot": 5,
+            "spineTwist": 0.12,
+            "weightShift": 0.35,
+            "headLevel": 7,
+            "lean": 0,
+            "headTilt": 0,
+            "vault": true,
+            "ankleRoll": 8,
+            "toeRoll": 22,
+            "handCurl": 16,
+            "wristGive": 6,
+            "cadence": 1,
+            "stepWidth": 0.16,
+            "heelRise": 30,
+            "seconds": 1.1,
+            "duty": 0.55,
+            "heelMax": 70,
+            "heelRoll": true,
+            "swingFoot": true,
+            "swingClear": 0.008,
+            "tilt": 0
+          }
+        },
+        "laws": 23
+      },
+      "grade": "play",
+      "crowd": true,
+      "budget": 8000
+    },
+    "person-8": {
+      "hero": {
+        "cast": "male",
+        "tune": {
+          "shoulders": 1.15,
+          "legs": 1.05,
+          "depth": 1.05
+        },
+        "expression": {
+          "aperture": 0.75
+        },
+        "hair": {
+          "style": "swept"
+        },
+        "palette": {
+          "Skin": "#825c43",
+          "Hair": "#3b2a20",
+          "Top": "#eef0f3",
+          "Bottom": "#24272f",
+          "Outer": "#24272f"
+        },
+        "outfit": {
+          "type": "outfit",
+          "style": "suit",
+          "dials": {
+            "ornament": 0
+          }
+        },
+        "stylism": {
+          "genre": "modern",
+          "register": "grounded",
+          "detail": "considered"
+        },
+        "form": "tiered",
+        "motion": {
+          "walk": {
+            "strideLength": 0.55,
+            "cross": 0,
+            "stepFlare": 1,
+            "stepRoll": 14,
+            "stanceKnee": 10,
+            "swingLift": 46,
+            "armSwing": 22,
+            "elbowBase": 16,
+            "elbowSwing": 14,
+            "hipSway": 0.05,
+            "pelvisRot": 5,
+            "shoulderRot": 5,
+            "spineTwist": 0.12,
+            "weightShift": 0.35,
+            "headLevel": 7,
+            "lean": 0,
+            "headTilt": 0,
+            "vault": true,
+            "ankleRoll": 8,
+            "toeRoll": 22,
+            "handCurl": 16,
+            "wristGive": 6,
+            "cadence": 1,
+            "stepWidth": 0.16,
+            "heelRise": 30,
+            "seconds": 1.1,
+            "duty": 0.55,
+            "heelMax": 70,
+            "heelRoll": true,
+            "swingFoot": true,
+            "swingClear": 0.008,
+            "tilt": 0
+          }
+        },
+        "laws": 23
+      },
+      "grade": "play",
+      "crowd": true,
+      "budget": 8000
+    },
+    "person-9": {
+      "hero": {
+        "cast": "male",
+        "tune": {
+          "shoulders": 1.15,
+          "legs": 1.05,
+          "depth": 1.05
+        },
+        "expression": {
+          "mouthCorner": -0.003,
+          "aperture": 0.75
+        },
+        "hair": {
+          "style": "swept"
+        },
+        "palette": {
+          "Skin": "#3a312a",
+          "Hair": "#5a3c28",
+          "Top": "#eef0f3",
+          "Bottom": "#24272f",
+          "Outer": "#24272f"
+        },
+        "outfit": {
+          "type": "outfit",
+          "style": "suit",
+          "dials": {
+            "ornament": 0
+          }
+        },
+        "stylism": {
+          "genre": "modern",
+          "register": "grounded",
+          "detail": "considered"
+        },
+        "form": "tiered",
+        "motion": {
+          "walk": {
+            "strideLength": 0.55,
+            "cross": 0,
+            "stepFlare": 1,
+            "stepRoll": 14,
+            "stanceKnee": 10,
+            "swingLift": 46,
+            "armSwing": 22,
+            "elbowBase": 16,
+            "elbowSwing": 14,
+            "hipSway": 0.05,
+            "pelvisRot": 5,
+            "shoulderRot": 5,
+            "spineTwist": 0.12,
+            "weightShift": 0.35,
+            "headLevel": 7,
+            "lean": 0,
+            "headTilt": 0,
+            "vault": true,
+            "ankleRoll": 8,
+            "toeRoll": 22,
+            "handCurl": 16,
+            "wristGive": 6,
+            "cadence": 1,
+            "stepWidth": 0.16,
+            "heelRise": 30,
+            "seconds": 1.1,
+            "duty": 0.55,
+            "heelMax": 70,
+            "heelRoll": true,
+            "swingFoot": true,
+            "swingClear": 0.008,
+            "tilt": 0
+          }
+        },
+        "laws": 23
+      },
+      "grade": "play",
+      "crowd": true,
+      "budget": 8000
+    },
+    "person-10": {
+      "hero": {
+        "cast": "male",
+        "tune": {
+          "shoulders": 1.06
+        },
+        "expression": {
+          "aperture": 1.2
+        },
+        "hair": {
+          "style": "taper"
+        },
+        "palette": {
+          "Skin": "#604134",
+          "Hair": "#1c1714",
+          "Top": "#17181c",
+          "Bottom": "#17181c",
+          "Outer": "#2e2b28"
+        },
+        "outfit": {
+          "type": "outfit",
+          "style": "operative",
+          "dials": {
+            "ornament": 0
+          }
+        },
+        "stylism": {
+          "genre": "modern",
+          "register": "grounded",
+          "detail": "considered",
+          "silhouette": "needle"
+        },
+        "form": "tiered",
+        "motion": {
+          "walk": {
+            "strideLength": 0.55,
+            "cross": 0,
+            "stepFlare": 1,
+            "stepRoll": 14,
+            "stanceKnee": 10,
+            "swingLift": 46,
+            "armSwing": 22,
+            "elbowBase": 16,
+            "elbowSwing": 14,
+            "hipSway": 0.05,
+            "pelvisRot": 5,
+            "shoulderRot": 5,
+            "spineTwist": 0.12,
+            "weightShift": 0.35,
+            "headLevel": 7,
+            "lean": 0,
+            "headTilt": 0,
+            "vault": true,
+            "ankleRoll": 8,
+            "toeRoll": 22,
+            "handCurl": 16,
+            "wristGive": 6,
+            "cadence": 1,
+            "stepWidth": 0.16,
+            "heelRise": 30,
+            "seconds": 1.1,
+            "duty": 0.55,
+            "heelMax": 70,
+            "heelRoll": true,
+            "swingFoot": true,
+            "swingClear": 0.008,
+            "tilt": 0
+          }
+        },
+        "laws": 23
+      },
+      "grade": "play",
+      "crowd": true,
+      "budget": 8000
+    },
+    "person-11": {
+      "hero": {
+        "cast": "female",
+        "tune": {
+          "shoulders": 0.92,
+          "waist": 0.86,
+          "hips": 1.01,
+          "neck": 1.06
+        },
+        "expression": {
+          "mouthCorner": 0.005
+        },
+        "hair": {
+          "style": "bob"
+        },
+        "palette": {
+          "Skin": "#eadaba",
+          "Hair": "#1c1714",
+          "Top": "#eef0f3",
+          "Bottom": "#24272f",
+          "Outer": "#24272f"
+        },
+        "outfit": {
+          "type": "outfit",
+          "style": "suit",
+          "dials": {
+            "ornament": 0
+          }
+        },
+        "stylism": {
+          "genre": "modern",
+          "register": "grounded",
+          "detail": "considered"
+        },
+        "form": "tiered",
+        "motion": {
+          "walk": {
+            "strideLength": 0.55,
+            "cross": 0,
+            "stepFlare": 1,
+            "stepRoll": 14,
+            "stanceKnee": 10,
+            "swingLift": 46,
+            "armSwing": 22,
+            "elbowBase": 16,
+            "elbowSwing": 14,
+            "hipSway": 0.05,
+            "pelvisRot": 5,
+            "shoulderRot": 5,
+            "spineTwist": 0.12,
+            "weightShift": 0.35,
+            "headLevel": 7,
+            "lean": 0,
+            "headTilt": 0,
+            "vault": true,
+            "ankleRoll": 8,
+            "toeRoll": 22,
+            "handCurl": 16,
+            "wristGive": 6,
+            "cadence": 1,
+            "stepWidth": 0.05,
+            "heelRise": 30,
+            "seconds": 1.1,
+            "duty": 0.55,
+            "heelMax": 70,
+            "heelRoll": true,
+            "swingFoot": true,
+            "swingClear": 0.008,
+            "tilt": 0
+          }
+        },
+        "laws": 23
+      },
+      "grade": "play",
+      "crowd": true,
+      "budget": 8000
+    },
+    "person-12": {
+      "hero": {
+        "cast": "female",
+        "tune": {
+          "shoulders": 1.2,
+          "waist": 1.04,
+          "depth": 1.15,
+          "upperArm": 1.2,
+          "forearm": 1.2,
+          "thigh": 1.15,
+          "hips": 1.06,
+          "neck": 1.06
+        },
+        "expression": {
+          "browTilt": 0.006,
+          "aperture": 1.2
+        },
+        "gesture": "guard",
+        "hair": {
+          "style": "wavy",
+          "wave": 1.6
+        },
+        "palette": {
+          "Skin": "#eadaba",
+          "Hair": "#1c1714",
+          "Top": "#a2947c",
+          "Bottom": "#8a7458"
+        },
+        "outfit": {
+          "type": "outfit",
+          "style": "casual",
+          "dials": {
+            "ornament": 0
+          }
+        },
+        "stylism": {
+          "genre": "modern",
+          "register": "grounded",
+          "detail": "considered"
+        },
+        "form": "tiered",
+        "motion": {
+          "walk": {
+            "strideLength": 0.55,
+            "cross": 0,
+            "stepFlare": 1,
+            "stepRoll": 14,
+            "stanceKnee": 10,
+            "swingLift": 46,
+            "armSwing": 22,
+            "elbowBase": 16,
+            "elbowSwing": 14,
+            "hipSway": 0.05,
+            "pelvisRot": 5,
+            "shoulderRot": 5,
+            "spineTwist": 0.12,
+            "weightShift": 0.35,
+            "headLevel": 7,
+            "lean": 0,
+            "headTilt": 0,
+            "vault": true,
+            "ankleRoll": 8,
+            "toeRoll": 22,
+            "handCurl": 16,
+            "wristGive": 6,
+            "cadence": 1,
+            "stepWidth": 0.05,
+            "heelRise": 30,
+            "seconds": 1.1,
+            "duty": 0.55,
+            "heelMax": 70,
+            "heelRoll": true,
+            "swingFoot": true,
+            "swingClear": 0.008,
+            "tilt": 0
+          }
+        },
+        "laws": 23
+      },
+      "grade": "play",
+      "crowd": true,
+      "budget": 8000
     },
     "giver-vince": {
       "hero": {
