@@ -322,7 +322,7 @@
       "pilotable": true,
       "rule": {
         "type": "platform",
-        "speed": 3.8,
+        "speed": 4.8,
         "walkSpeed": 1.5,
         "walkStride": 2,
         "turn": 2.6,
@@ -334,12 +334,13 @@
         "collideRadius": 0.3,
         "collideHeight": 1.726,
         "step": 0.3,
-        "sprintSpeed": 6.5,
+        "sprintSpeed": 7.5,
         "accel": 8,
         "decel": 12,
         "turnRun": 1.5,
         "turnAccel": 14,
         "sprintClip": true,
+        "gaitFit": "run",
         "strikeContact": [
           0.28,
           0.62
