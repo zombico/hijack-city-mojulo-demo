@@ -2,26 +2,10 @@
   "kind": "stage",
   "kit": "bay-gallery",
   "compose": {
-    "intent": {
-      "construction": "gallery",
-      "palette": "gallery",
-      "plot": "gallery",
-      "dressing": "gallery"
-    },
-    "resolved": {
-      "construction": "gallery",
-      "palette": "gallery",
-      "plot": "gallery",
-      "dressing": "gallery",
-      "mood": "even"
-    },
-    "said": {
-      "construction": "pinned",
-      "palette": "pinned",
-      "plot": "pinned",
-      "dressing": "pinned",
-      "mood": "none said: even"
-    }
+    "construction": "gallery",
+    "palette": "gallery",
+    "plot": "gallery",
+    "dressing": "gallery"
   },
   "props": false,
   "program": {
@@ -74,6 +58,9 @@
         "jumpWindup": 0.15,
         "stride": 1.72,
         "sprintStride": 2.93,
+        "gaitFit": {
+          "reach": 1
+        },
         "eye": 0,
         "collideRadius": 0.3,
         "collideHeight": 1.726,
@@ -602,7 +589,8 @@
       },
       "body": {
         "type": "figure-rig",
-        "figure": "hero"
+        "figure": "hero",
+        "plant": true
       },
       "transform": {
         "pos": [
@@ -664,10 +652,23 @@
         "ornaments": [],
         "from": "modern"
       },
-      "icons": "solid"
+      "icons": "solid",
+      "focus": "fill",
+      "tokens": {
+        "ink": "#fff8e9",
+        "panel": "#092631",
+        "line": "#51838a",
+        "accent": "#ffc447",
+        "accent2": "#65dec6",
+        "hp": "#65dec6"
+      }
     },
     "map": {
       "shops": false
+    },
+    "phone": {
+      "title": "City shifts",
+      "roles": true
     }
   },
   "screen": "screen"

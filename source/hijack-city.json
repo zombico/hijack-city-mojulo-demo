@@ -1,0 +1,568 @@
+{
+  "id": "hijack-city",
+  "name": "Hijack City",
+  "seed": 2,
+  "mode": "autonomous",
+  "screen": "screen",
+  "style": {
+    "kit": "trail-valley",
+    "geocube": {
+      "from": "valley-morning",
+      "era": "gen-7"
+    },
+    "clouds": "fair",
+    "finish": true,
+    "cone": true
+  },
+  "characters": {
+    "direction": {
+      "tradition": "western"
+    },
+    "hero": {
+      "looks": {
+        "body": {
+          "cast": "male"
+        },
+        "underlayer": {
+          "type": "outfit",
+          "style": "streetwear",
+          "language": {
+            "bottom": {
+              "cut": "tapered",
+              "fit": "eased"
+            }
+          }
+        }
+      },
+      "motion": {
+        "vibe": [
+          "bold",
+          "athletic",
+          "compact"
+        ]
+      },
+      "actions": {
+        "idiom": "city-stalker-like"
+      }
+    }
+  },
+  "foot": {
+    "from": "person",
+    "jog": 4.8,
+    "sprint": 7.5
+  },
+  "levels": {
+    "district": {
+      "name": "The district",
+      "seed": 2,
+      "geocity": {
+        "metro": {
+          "from": "lakeshore",
+          "rings": {
+            "core": 350,
+            "frame": 700
+          }
+        },
+        "extent": [
+          1800,
+          1500
+        ],
+        "water": {
+          "sides": [
+            "s"
+          ],
+          "depth": 200
+        },
+        "core": [
+          0.5,
+          0.2
+        ],
+        "evoke": "neighbourhood",
+        "at": "B2",
+        "round": 2,
+        "shops": true,
+        "junctions": "road",
+        "ramps": "diamond",
+        "streetSigns": {
+          "at": [
+            540,
+            450
+          ],
+          "radius": 5000,
+          "limit": 12
+        },
+        "suburbs": "geotown",
+        "roads": {
+          "streetcar": {
+            "most": 1
+          }
+        },
+        "outskirts": "west-coast",
+        "streetArt": true,
+        "dump": true,
+        "dock": true,
+        "office": true,
+        "cityhall": true,
+        "beat": 2,
+        "enter": [
+          "arcade",
+          "house",
+          "library",
+          "aquarium",
+          "zoo"
+        ],
+        "museum": {
+          "name": "The City Museum"
+        },
+        "grass": false,
+        "start": "far"
+      }
+    }
+  },
+  "topology": "interconnected",
+  "errands": [
+    {
+      "id": "pickup",
+      "name": "The pick-up",
+      "contact": "vince",
+      "meet": "far",
+      "giver": "district",
+      "reward": [
+        {
+          "item": "coin",
+          "n": 60
+        }
+      ],
+      "offer": "New in town? I've got work. A package across the district, back to me. Don't open it.",
+      "list": [
+        {
+          "item": "package",
+          "at": "district"
+        }
+      ],
+      "mission": {}
+    },
+    {
+      "id": "hot-goods",
+      "name": "Hot goods",
+      "contact": "vince",
+      "meet": "far",
+      "giver": "district",
+      "reward": [
+        {
+          "item": "coin",
+          "n": 90
+        }
+      ],
+      "offer": "A friend left a case in a shop. The owner will call the police. Bring it here clean.",
+      "list": [
+        {
+          "item": "case",
+          "at": "district"
+        }
+      ],
+      "mission": {
+        "heat": 2,
+        "clean": true
+      }
+    },
+    {
+      "id": "rush",
+      "name": "Against the clock",
+      "contact": "vince",
+      "meet": "far",
+      "giver": "district",
+      "reward": [
+        {
+          "item": "coin",
+          "n": 80
+        }
+      ],
+      "offer": "My sister's medicine. You have two and a half minutes. Drive.",
+      "list": [
+        {
+          "item": "medicine",
+          "at": "district"
+        }
+      ],
+      "mission": {
+        "time": 150
+      }
+    },
+    {
+      "id": "the-jeweller",
+      "name": "The jeweller",
+      "contact": "vince",
+      "meet": "far",
+      "giver": "district",
+      "reward": [
+        {
+          "item": "coin",
+          "n": 300
+        }
+      ],
+      "offer": "This is the one. The jeweller's. Take the stones, lose the police, bring them to me. Five minutes.",
+      "list": [
+        {
+          "item": "stones",
+          "at": "district"
+        }
+      ],
+      "mission": {
+        "heat": 3,
+        "clean": true,
+        "time": 300,
+        "final": true
+      }
+    },
+    {
+      "id": "fare",
+      "giver": "district",
+      "repeat": true,
+      "reward": [
+        {
+          "item": "coin",
+          "n": 12
+        }
+      ],
+      "list": [
+        {
+          "item": "passenger",
+          "at": "district"
+        }
+      ],
+      "app": "taskfu"
+    },
+    {
+      "id": "bin-round",
+      "name": "Bin round",
+      "vehicle": "garbage",
+      "repeat": true,
+      "reward": [
+        {
+          "item": "coin",
+          "n": 40
+        }
+      ],
+      "giver": "district"
+    },
+    {
+      "id": "heavy-haul",
+      "name": "Heavy vehicle call",
+      "vehicle": "heavy",
+      "repeat": true,
+      "reward": [
+        {
+          "item": "coin",
+          "n": 60
+        }
+      ],
+      "giver": "district"
+    },
+    {
+      "id": "bus-route",
+      "name": "Bus route",
+      "vehicle": "bus",
+      "repeat": true,
+      "reward": [
+        {
+          "item": "coin",
+          "n": 50
+        }
+      ],
+      "giver": "district"
+    },
+    {
+      "id": "street-sweeping",
+      "name": "Street sweeping",
+      "vehicle": "sweeper",
+      "repeat": true,
+      "reward": [
+        {
+          "item": "coin",
+          "n": 35
+        }
+      ],
+      "giver": "district"
+    },
+    {
+      "id": "groundskeeping",
+      "name": "Groundskeeping",
+      "vehicle": "groundskeeper",
+      "repeat": true,
+      "reward": [
+        {
+          "item": "coin",
+          "n": 45
+        }
+      ],
+      "giver": "district"
+    },
+    {
+      "id": "dig-and-load",
+      "name": "Dig and load",
+      "vehicle": "excavator",
+      "repeat": true,
+      "reward": [
+        {
+          "item": "coin",
+          "n": 70
+        }
+      ],
+      "giver": "district"
+    },
+    {
+      "id": "office-temp",
+      "name": "Office temp",
+      "vehicle": "temp",
+      "repeat": true,
+      "giver": "district"
+    },
+    {
+      "id": "movers",
+      "name": "Movers",
+      "vehicle": "movers",
+      "repeat": true,
+      "giver": "district"
+    },
+    {
+      "id": "materials",
+      "name": "Delivery orders",
+      "vehicle": "freight",
+      "after": "dig-and-load",
+      "repeat": true,
+      "reward": [
+        {
+          "item": "coin",
+          "n": 80
+        }
+      ],
+      "giver": "district"
+    },
+    {
+      "id": "ambulance-calls",
+      "name": "Ambulance calls",
+      "vehicle": "ambulance",
+      "repeat": true,
+      "reward": [
+        {
+          "item": "coin",
+          "n": 55
+        }
+      ],
+      "giver": "district"
+    },
+    {
+      "id": "fire-calls",
+      "name": "Fire calls",
+      "vehicle": "fire",
+      "repeat": true,
+      "reward": [
+        {
+          "item": "coin",
+          "n": 65
+        }
+      ],
+      "giver": "district"
+    },
+    {
+      "id": "courier-run",
+      "name": "Courier run",
+      "vehicle": "courier",
+      "repeat": true,
+      "reward": [
+        {
+          "item": "coin",
+          "n": 40
+        }
+      ],
+      "giver": "district"
+    },
+    {
+      "id": "mail-round",
+      "name": "Mail round",
+      "vehicle": "mail",
+      "repeat": true,
+      "reward": [
+        {
+          "item": "coin",
+          "n": 35
+        }
+      ],
+      "giver": "district"
+    }
+  ],
+  "ui": {
+    "theme": {
+      "from": "downtown",
+      "icons": "solid",
+      "focus": "fill",
+      "tokens": {
+        "ink": "#fff8e9",
+        "panel": "#092631",
+        "line": "#51838a",
+        "accent": "#ffc447",
+        "accent2": "#65dec6",
+        "hp": "#65dec6"
+      }
+    },
+    "colour": "theme",
+    "menu": "dispatch",
+    "phone": {
+      "title": "City shifts",
+      "roles": true
+    },
+    "map": {
+      "shops": false
+    }
+  },
+  "unlocks": [
+    {
+      "after": "fare",
+      "open": [
+        "respray"
+      ],
+      "from": "Dispatch",
+      "says": "First fare paid. The garage is on your map if you want a new colour."
+    },
+    {
+      "after": "pickup",
+      "open": [
+        "guns"
+      ],
+      "from": "Vince",
+      "says": "Thanks for the delivery. I marked a shop on your map."
+    }
+  ],
+  "factions": {
+    "reds": {
+      "name": "The Reds",
+      "colour": "#c0392b",
+      "turf": "north",
+      "rivals": [
+        "dockers"
+      ],
+      "says": "You ride with the Reds now.",
+      "board": [
+        {
+          "id": "torch",
+          "name": "Send a message",
+          "act": {
+            "verb": "torch",
+            "target": "car",
+            "on": "dockers",
+            "fight": true
+          },
+          "reward": [
+            {
+              "item": "coin",
+              "n": 50
+            }
+          ],
+          "says": "Docker cars keep parking on our side. Fix that."
+        },
+        {
+          "id": "tag",
+          "name": "Mark the block",
+          "act": {
+            "verb": "tag",
+            "target": "wall"
+          },
+          "standing": 2,
+          "rank": 1
+        }
+      ]
+    },
+    "dockers": {
+      "name": "The Dockers",
+      "colour": "#2e86c1",
+      "turf": "south",
+      "rivals": [
+        "reds"
+      ],
+      "board": [
+        {
+          "id": "repo",
+          "name": "Repossession",
+          "act": {
+            "verb": "take",
+            "target": "car",
+            "on": "reds"
+          },
+          "reward": [
+            {
+              "item": "coin",
+              "n": 40
+            }
+          ]
+        }
+      ],
+      "crew": "docker"
+    }
+  },
+  "foes": {
+    "docker": {
+      "class": "pursuer",
+      "skin": {
+        "people": "human",
+        "dress": {
+          "faction": "streetGang",
+          "colourway": "blue"
+        }
+      }
+    }
+  },
+  "minigames": [
+    {
+      "game": "blocks",
+      "where": "inside"
+    },
+    {
+      "game": "match",
+      "where": "inside"
+    },
+    {
+      "game": "fishing",
+      "where": "quay"
+    }
+  ],
+  "sound": {
+    "bed": "block"
+  },
+  "music": {
+    "cues": {
+      "level:district": "shady",
+      "title": "vibrant",
+      "menu": "vibrant"
+    }
+  },
+  "law": {
+    "drivers": true
+  },
+  "shops": {
+    "respray": true,
+    "guns": true
+  },
+  "municipal": {
+    "requests": [
+      {
+        "id": "pothole",
+        "kind": "pothole",
+        "from": "Mrs. Henderson"
+      },
+      {
+        "id": "fence",
+        "kind": "fence",
+        "from": "Marjorie, again"
+      },
+      {
+        "id": "park-litter",
+        "kind": "park",
+        "from": "The Residents' Association (all three of them)"
+      }
+    ]
+  },
+  "hidden": {
+    "stars": 10
+  }
+}

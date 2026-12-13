@@ -29,7 +29,7 @@
   "play": {
     "minigames": [
       {
-        "id": "desk",
+        "id": "field-desk",
         "game": "deskwork",
         "title": "Synergetics Intranet",
         "at": {
@@ -39,7 +39,7 @@
           ],
           "r": 2.6
         },
-        "prompt": "sit down and log in",
+        "prompt": "open reports or start a shift",
         "gold": 0.1,
         "purse": "held:bag:coin",
         "level": "held:bag:commendation",
@@ -397,17 +397,12 @@
               "patience": 40
             }
           ]
-        ],
-        "if": {
-          "var": "held:bag:office-id",
-          "gte": 1
-        },
-        "locked": "Security: no badge, no desk. The agency did say to bring ID."
+        ]
       }
     ],
     "cues": [
       {
-        "id": "desk-reception-hello",
+        "id": "field-desk-reception-hello",
         "when": {
           "near": {
             "at": [
@@ -419,15 +414,15 @@
         },
         "once": true,
         "then": {
-          "say": "Reception: You must be the new temp. Desk 104, down the hall on the right. Badge visible at all times. We will know.",
+          "say": "Reports and temp shifts · desk 104",
           "as": "toast",
           "ttl": 6
         }
       },
       {
-        "id": "desk-won",
+        "id": "field-desk-won",
         "when": {
-          "on": "minigame-won:desk"
+          "on": "minigame-won:field-desk"
         },
         "then": {
           "say": "Darla: Great shift! Come back tomorrow. Tomorrow is any time you like, legally speaking.",
@@ -436,9 +431,9 @@
         }
       },
       {
-        "id": "desk-lost",
+        "id": "field-desk-lost",
         "when": {
-          "on": "minigame-lost:desk"
+          "on": "minigame-lost:field-desk"
         },
         "then": {
           "say": "Darla: We need to talk about your numbers. Not now. Never, ideally. Try again.",
@@ -479,6 +474,9 @@
         "jumpWindup": 0.15,
         "stride": 1.72,
         "sprintStride": 2.93,
+        "gaitFit": {
+          "reach": 1
+        },
         "eye": 0,
         "collideRadius": 0.3,
         "collideHeight": 1.726,
@@ -1007,7 +1005,8 @@
       },
       "body": {
         "type": "figure-rig",
-        "figure": "hero"
+        "figure": "hero",
+        "plant": true
       },
       "transform": {
         "pos": [
@@ -1069,10 +1068,23 @@
         "ornaments": [],
         "from": "modern"
       },
-      "icons": "solid"
+      "icons": "solid",
+      "focus": "fill",
+      "tokens": {
+        "ink": "#fff8e9",
+        "panel": "#092631",
+        "line": "#51838a",
+        "accent": "#ffc447",
+        "accent2": "#65dec6",
+        "hp": "#65dec6"
+      }
     },
     "map": {
       "shops": false
+    },
+    "phone": {
+      "title": "City shifts",
+      "roles": true
     }
   },
   "screen": "screen"
