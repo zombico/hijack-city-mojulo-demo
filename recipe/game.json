@@ -137,15 +137,24 @@
       }
     }
   ],
+  "music": {
+    "victory": "hijack-city-cue-victory",
+    "defeat": "hijack-city-cue-defeat",
+    "menu": "hijack-city-cue-menu"
+  },
   "theme": {
-    "bg": "#f7ede0",
-    "panel": "#fff9f2",
-    "line": "#abc1d3",
-    "ink": "#15212a",
-    "accent": "#d36e58",
-    "accent2": "#774e96"
+    "bg": "#0e0e1a",
+    "panel": "#171626",
+    "line": "#3c3c59",
+    "ink": "#fcf0e0",
+    "accent": "#cda246",
+    "accent2": "#72d3b9"
   },
   "shell": "play",
+  "front": {
+    "layout": "lower-third",
+    "credits": {}
+  },
   "ui": {
     "theme": {
       "from": {
@@ -177,18 +186,19 @@
         "ornaments": [],
         "from": "modern"
       },
-      "icons": "solid"
-    }
+      "icons": "solid",
+      "focus": "fill",
+      "tokens": {
+        "ink": "#fff8e9",
+        "panel": "#092631",
+        "line": "#51838a",
+        "accent": "#ffc447",
+        "accent2": "#65dec6",
+        "hp": "#65dec6"
+      }
+    },
+    "menu": "dispatch"
   },
   "screen": "screen",
-  "front": {
-    "layout": "lower-third",
-    "credits": {}
-  },
-  "music": {
-    "victory": "hijack-city-cue-victory",
-    "defeat": "hijack-city-cue-defeat",
-    "menu": "hijack-city-cue-menu"
-  },
   "contractVersion": 1
 }
